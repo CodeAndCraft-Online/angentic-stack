@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: angentic-stack-deploy
+  namespace: angentic
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: angentic-stack
+  template:
+    metadata:
+      labels:
+        app: angentic-stack
+    spec:
+      containers:
+      - name: angentic-stack
+        image: codeandcraftonline/angentic-stack:0.0.10
+        ports:
+        - containerPort: 8080

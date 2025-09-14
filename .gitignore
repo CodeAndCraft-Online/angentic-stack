@@ -1,0 +1,31 @@
+# IDEs and Editors
+.vscode/
+.idea/
+
+# Dependency directories (remove them if you manage your deps via Bundler)
+node_modules
+vendor
+
+# Build environment
+.env
+.env.*
+*.lock
+
+# Log files
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Docker specific files
+Dockerfile
+.dockerignore
+
+# Go specific files
+go.mod
+go.sum
+
+# Compiled binaries
+main
